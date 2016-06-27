@@ -1,1 +1,3 @@
-Author: [Samir Zahran](http://samiare.net) | [This Also](http://thisalso.com)
+The MIT License (MIT)
+
+Copyright © 2016 [Samir Zahran](http://samiare.net)

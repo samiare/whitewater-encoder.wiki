@@ -1,36 +1,32 @@
 **Table of contents**
 
-**[Home](Home)**
-
-___
+**[Introduction](Home)**
 
 **[Installation](Installation)**
 
 - [From PyPI](Installation#from-pypi)
 - [Manual Installation](Installation#manual-installation)
 
+**[Command Line Tool](Command Line Tool)**
 
-**[Command Line Usage](Command Line Usage)**
+**[Python API](Python API)**
 
-- [Usage](Command Line Usage#usage)
-
-
-**[Python Module Usage](Python Module Usage)**
-
-- [Basic Usage](Python Module Usage#basic-usage)
-- [Using with Options](Python Module Usage#using-with-options)
-
-
-**[The Whitewater Class](The Whitewater Class)**
-
-- [Parameters](The Whitewater Class#parameters)
-- [Methods](The Whitewater Class#methods)
-- [Hooks](The Whitewater Class#hooks)
+- [Parameters](Python API#parameters)
+- [Methods](Python API#methods)
+- [Hooks](Python API#hooks)
 
 ___
 
-**[Appendix](Appendix)**
+**[How It Works](How It Works)**
 
-- [How the Encoder Works](Appendix#how-the-encoder-works)
-- [Video File Structure](Appendix#video-file-structure)
-- [History](Appendix#history)
+- [A Brief Explanation](How It Works#a-brief-explanation)
+- [Output](How It Works#output)
+
+
+**[Glossary](Glossary)**
+
+- [Blocks](Glossary#blocks)
+- [Blocksize](Glossary#blocksize)
+- [Diffmaps](Glossary#diffmaps)
+- [Manifest](Glossary#manifest)
+- [Root-Mean-Square](Glossary#root-mean-square)
