@@ -1,4 +1,4 @@
-# From PyPI
+# From [PyPI](http://pypi.python.org)
 
 ```bash
 $ pip install whitewater
