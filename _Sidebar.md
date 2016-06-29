@@ -14,3 +14,5 @@
 [A Brief Explanation](How It Works#a-brief-explanation)  
 [Output](How It Works#output-format)  
 [Glossary](How It Works#glossary)
+
+→ [Visit the project homepage](https://samiare.github.io/whitewater-player)
