@@ -22,10 +22,10 @@ Name | Type | Description
 
 Name | Type | Description | Default
 ---- | :--: | ----------- | -------
-`blocksize` | `int` | The width/height of a single grid cell when checking one frame against the previous one. [What is blocksize?](Glossary#blocksize) | `8`
-`grid` | `int` | The size of the diffmap images in rows and columns, not absolute pixels. [What are diffmaps?](Glossary#diffmaps) | `256`
+`blocksize` | `int` | The width/height of a single grid cell when checking one frame against the previous one. [What is blocksize?](How It Works#blocksize) | `8`
+`grid` | `int` | The size of the diffmap images in rows and columns, not absolute pixels. [What are diffmaps?](How It Works#diffmaps) | `256`
 `quality` | `int` | JPEG quality setting (only applies when `format` is set to `"JPEG"`). | `75`
-`threshold` | `float` | RMS threshold for determining whether a single block of a frame is different from the previous one. [What is RMS?](Glossary#root-mean-square) | `1.0`
+`threshold` | `float` | RMS threshold for determining whether a single block of a frame is different from the previous one. [What is RMS?](How It Works#root-mean-square) | `1.0`
 `format` | `str` | File format to save diffmap images as (either `"JPEG"`, `"PNG"` or `"GIF"`). | `"JPEG"`
 
 ```python

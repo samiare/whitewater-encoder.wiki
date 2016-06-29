@@ -1,9 +1,7 @@
-**[Introduction](Home)**
-
 **Whitewater Encoder**  
-**[Installation](Installation)**  
-[From PyPI](Installation#from-pypi)  
-[Manual Installation](Installation#manual-installation)
+**[Installation](Home)**  
+[From PyPI](Home#from-pypi)  
+[Manual Installation](Home#manual-installation)
 
 **[Command Line Tool](Command Line Tool)**
 
@@ -12,14 +10,7 @@
 [Methods](Python API#methods)  
 [Hooks](Python API#hooks)
 
-**Extras**  
-**[How It Works](How It Works)**  
+**How It Works**  
 [A Brief Explanation](How It Works#a-brief-explanation)  
-[Output](How It Works#output)
-
-**[Glossary](Glossary)**  
-[Blocks](Glossary#blocks)  
-[Blocksize](Glossary#blocksize)  
-[Diffmaps](Glossary#diffmaps)  
-[Manifest](Glossary#manifest)  
-[Root-Mean-Square](Glossary#root-mean-square)
+[Output](How It Works#output-format)  
+[Glossary](How It Works#glossary)

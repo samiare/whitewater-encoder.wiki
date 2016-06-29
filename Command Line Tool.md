@@ -17,13 +17,13 @@ You can use `-h, --help` to display this information.
 
 ### `--blocksize <size>`
    
-The width/height of a single grid cell when checking one frame against the previous one. [What is blocksize?](Glossary#blocksize)
+The width/height of a single grid cell when checking one frame against the previous one. [What is blocksize?](How It Works#blocksize)
 
 Default: `8`
    
 ### `--grid <size>`
 
-The size of the diffmap images in rows and columns, not absolute pixels. [What are diffmaps?](Glossary#diffmaps)
+The size of the diffmap images in rows and columns, not absolute pixels. [What are diffmaps?](How It Works#diffmaps)
 
 Default: `256`
 
@@ -35,7 +35,7 @@ Default: `75`
 
 ### `--threshold <rms>`
 
-RMS threshold for determining whether a single block of a frame is different from the previous one. [What is RMS?](Glossary#root-mean-square)
+RMS threshold for determining whether a single block of a frame is different from the previous one. [What is RMS?](How It Works#root-mean-square)
 
 Default: `1.0`
                      
