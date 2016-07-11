@@ -15,4 +15,5 @@
 [Output](How It Works#output-format)  
 [Glossary](How It Works#glossary)
 
-→ [Visit the project homepage](https://samiare.github.io/whitewater-mobile-video)
+→ [Visit the homepage](https://samiare.github.io/whitewater-mobile-video)  
+→ [Learn about the player](https://github.com/samiare/whitewater-mobile-video)
