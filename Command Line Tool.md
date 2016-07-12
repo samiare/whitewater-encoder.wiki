@@ -1,4 +1,4 @@
-The simplest way to encode videos is to [install](Installation) the Whitewater command line tool on your computer.
+The simplest way to encode videos is to [install](Home#from-pypi) the Whitewater command line tool on your computer.
 
 ```bash
 $ whitewater <file>... [options]

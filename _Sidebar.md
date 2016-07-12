@@ -11,9 +11,8 @@
 [Hooks](Python API#hooks)
 
 **How It Works**  
-[A Brief Explanation](How It Works#a-brief-explanation)  
-[Output](How It Works#output-format)  
-[Glossary](How It Works#glossary)
+[Glossary](How It Works#glossary)  
+[Output](How It Works#output-format)
 
 → [Visit the homepage](https://samiare.github.io/whitewater-mobile-video)  
 → [Learn about the player](https://github.com/samiare/whitewater-mobile-video)

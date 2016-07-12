@@ -1,22 +1,3 @@
-# A Brief Explanation
-
-The Whitewater Encoder converts videos from actual video files into a series of images that the player can use to recreate a video using HTML's `<canvas>` tag.
-
-However, rather than save each frame as a standalone image, which would be wasteful, the encoder only saves only a portion of each frame. Because one frame tends to be similar to the previous one, the encoder only has to store the pieces of a frame that have changed.
-
-
-# Output Format
-
-```
-└── [video_name]
-    ├── manifest.json
-    ├── first.jpg
-    ├── diff_001.jpg
-    ├── diff_002.jpg
-    │   …
-    └── diff_XXX.jpg
-```
-
 #Glossary
 
 ## Blocks
@@ -39,3 +20,16 @@ The main consideration in changing `grid` size is finding a balance between the 
 The [Root-Mean-Square (RMS)](http://effbot.org/zone/pil-comparing-images.htm) method is a way to determine the similarity of two images. It is used in Whitewater to determine whether two [blocks](#blocks) are different enough to store.
 
 RMS works by combining two images using a *difference* function and then making a calculation based on the histogram of the resulting image. An RMS value of 0 is perfectly identical. The default threshhold for difference in the encoder is an RMS value of 1.0, but this can be changed.
+
+
+# Output Format
+
+```
+└── [video_name]
+    ├── manifest.json
+    ├── first.jpg
+    ├── diff_001.jpg
+    ├── diff_002.jpg
+    │   …
+    └── diff_XXX.jpg
+```
